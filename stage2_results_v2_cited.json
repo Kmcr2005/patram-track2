@@ -1,0 +1,212 @@
+[
+  {
+    "id": "q1",
+    "category": "text",
+    "answerable": true,
+    "question": "According to the CSO release on June 30, 2005, what was the reaffirmed real GDP growth estimate for the full year 2004-05?",
+    "gold_answer": "6.9 per cent",
+    "gold_source": "rbi.pdf p.1",
+    "predicted_answer": "6.9 per cent [rbi.pdf, p.1]",
+    "parent_pages": [
+      "rbi.pdf p.1",
+      "rbi.pdf p.2",
+      "rbi.pdf p.14"
+    ]
+  },
+  {
+    "id": "q2",
+    "category": "text",
+    "answerable": true,
+    "question": "What was the total live water storage in the 76 major reservoirs as on July 15, 2005, as a percentage of the Full Reservoir Level (FRL)?",
+    "gold_answer": "28 per cent",
+    "gold_source": "rbi.pdf p.2",
+    "predicted_answer": "28 per cent of the Full Reservoir Level (FRL) as on July 15, 2005.\n\n[Doc: rbi.pdf, Page 2]",
+    "parent_pages": [
+      "rbi.pdf p.6",
+      "rbi.pdf p.2",
+      "rbi.pdf p.14"
+    ]
+  },
+  {
+    "id": "q3",
+    "category": "text",
+    "answerable": true,
+    "question": "What were the Centre's Ways and Means Advances (WMA) limits from the Reserve Bank in the first half (April-September) and second half (October-March) of 2005-06?",
+    "gold_answer": "Rs. 10,000 crore in the first half and Rs. 6,000 crore in the second half",
+    "gold_source": "rbi.pdf p.14",
+    "predicted_answer": "The Centre's Ways and Means Advances (WMA) limits from the Reserve Bank in the first half (April-September) and second half (October-March) of 2005-06 were Rs.10,000 crore and Rs.6,000 crore, respectively.\n\n[Doc: rbi.pdf, Page 14]",
+    "parent_pages": [
+      "rbi.pdf p.14",
+      "rbi.pdf p.8",
+      "rbi.pdf p.13"
+    ]
+  },
+  {
+    "id": "q4",
+    "category": "table",
+    "answerable": true,
+    "question": "In Table 2 (Progress of Area Coverage under Kharif Crops), what was the percentage variation (2005 over 2004) in area coverage for Total Pulses?",
+    "gold_answer": "-56.4",
+    "gold_source": "rbi.pdf p.3",
+    "predicted_answer": "-56.4",
+    "parent_pages": [
+      "rbi.pdf p.3",
+      "rbi.pdf p.4",
+      "rbi.pdf p.5"
+    ]
+  },
+  {
+    "id": "q5",
+    "category": "table",
+    "answerable": true,
+    "question": "According to Table 9, what was the real GDP growth projection for India in 2005-06 by CRISIL?",
+    "gold_answer": "7.0 per cent",
+    "gold_source": "rbi.pdf p.10",
+    "predicted_answer": "7.0",
+    "parent_pages": [
+      "rbi.pdf p.10",
+      "rbi.pdf p.1",
+      "rbi.pdf p.3"
+    ]
+  },
+  {
+    "id": "q6",
+    "category": "table",
+    "answerable": true,
+    "question": "In Table 10 (Central Government Finances), what is the 2005-06 Budget Estimate for the Gross Fiscal Deficit in Rs. Crore?",
+    "gold_answer": "1,51,144",
+    "gold_source": "rbi.pdf p.12",
+    "predicted_answer": "1,51,144\n\n[Doc: rbi.pdf, Page 12]",
+    "parent_pages": [
+      "rbi.pdf p.11",
+      "rbi.pdf p.13",
+      "rbi.pdf p.12"
+    ]
+  },
+  {
+    "id": "q7",
+    "category": "visual",
+    "answerable": true,
+    "question": "In Chart 1 (South-West Monsoon: Cumulative Rainfall up to July 13, 2005), how many meteorological sub-divisions received 'Excess' rainfall in 2005 compared to 2004?",
+    "gold_answer": "11 in 2005 compared to 5 in 2004",
+    "gold_source": "rbi.pdf p.2",
+    "predicted_answer": "11",
+    "parent_pages": [
+      "rbi.pdf p.2",
+      "sample-tables.pdf p.3",
+      "rbi.pdf p.14"
+    ]
+  },
+  {
+    "id": "q8",
+    "category": "visual",
+    "answerable": true,
+    "question": "According to Chart 2 (Growth in Index of Industrial Production), what was the Manufacturing growth rate in April-May 2005?",
+    "gold_answer": "10.5 per cent",
+    "gold_source": "rbi.pdf p.5",
+    "predicted_answer": "10.5",
+    "parent_pages": [
+      "rbi.pdf p.5",
+      "rbi.pdf p.6",
+      "rbi.pdf p.10"
+    ]
+  },
+  {
+    "id": "q9",
+    "category": "visual",
+    "answerable": true,
+    "question": "In Chart 4 (Performance of Infrastructure), what was the growth rate of Petroleum Refinery Products in April-May 2005?",
+    "gold_answer": "-6.9 per cent",
+    "gold_source": "rbi.pdf p.6",
+    "predicted_answer": "-6.9",
+    "parent_pages": [
+      "rbi.pdf p.6",
+      "rbi.pdf p.5",
+      "rbi.pdf p.9"
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "table",
+    "answerable": true,
+    "question": "In Table 2 (Expenditure by function \u00a3 million), what was the 2010/11 expenditure for 'Banking' under Agency services?",
+    "gold_answer": "44.23",
+    "gold_source": "sample-tables.pdf p.1",
+    "predicted_answer": "ABSTAIN",
+    "parent_pages": [
+      "sample-tables.pdf p.1",
+      "sample-tables.pdf p.8",
+      "sample-tables.pdf p.7"
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "table",
+    "answerable": true,
+    "question": "In Table 19 (Human Development Index trends), what was the 2010 HDI value listed for Albania?",
+    "gold_answer": "10.38",
+    "gold_source": "sample-tables.pdf p.7",
+    "predicted_answer": "10.38 [rbi.pdf, p.10]",
+    "parent_pages": [
+      "sample-tables.pdf p.7",
+      "rbi.pdf p.10",
+      "rbi.pdf p.6"
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "table",
+    "answerable": true,
+    "question": "In Table 29 (multiple headers attributes for each data cell), what was the 'Highest in 24 hours' rainfall for Asia in 2010?",
+    "gold_answer": "54.1",
+    "gold_source": "sample-tables.pdf p.11",
+    "predicted_answer": "73.1 [rbi.pdf, p.11]",
+    "parent_pages": [
+      "sample-tables.pdf p.11",
+      "sample-tables.pdf p.2",
+      "sample-tables.pdf p.3"
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What was the RBI repo rate announced in the Q1 2024-25 monetary policy review?",
+    "gold_answer": "NOT_FOUND",
+    "gold_source": null,
+    "predicted_answer": "ABSTAIN",
+    "parent_pages": [
+      "rbi.pdf p.10",
+      "rbi.pdf p.14",
+      "rbi.pdf p.4"
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the Human Development Index value for Japan in 2010 in Table 19?",
+    "gold_answer": "NOT_FOUND",
+    "gold_source": null,
+    "predicted_answer": "ABSTAIN",
+    "parent_pages": [
+      "sample-tables.pdf p.7",
+      "rbi.pdf p.10",
+      "rbi.pdf p.7"
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What was India's exact merchandise trade deficit in billions of USD during Q1 2005-06?",
+    "gold_answer": "NOT_FOUND",
+    "gold_source": null,
+    "predicted_answer": "ABSTAIN",
+    "parent_pages": [
+      "rbi.pdf p.3",
+      "rbi.pdf p.11",
+      "rbi.pdf p.14"
+    ]
+  }
+]
